@@ -103,28 +103,28 @@ This public case study should contain only:
 
 The work is independent and has received informal domain-expert feedback. It should not be described as formally supervised university research unless a faculty mentor explicitly agrees to that relationship.
 
-## Reproducibility plan
+## Public repository contents
 
-A public version of the repository can use the following structure:
+The public case-study repository currently includes data-independent evaluation code and synthetic unit tests:
 
 ```text
 README.md
-LICENSE
-docs/
-  methodology.md
-  results.md
-  rights-and-ethics.md
 scripts/
-  evaluate_cer.py
+  __init__.py
+  metrics.py
   normalize_geez.py
-  sample_review_server.py
 tests/
-  test_normalization.py
   test_metrics.py
-demo_data/
-  README.md
-  permitted_or_synthetic_sample.txt
+  test_normalize_geez.py
 ```
+
+Run the tests from the repository root with:
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+Future public additions can include methodology and results documents, a synthetic review demo, and independently permitted sample data.
 
 The private manuscript images, raw authenticated downloads, API responses containing sensitive metadata, and unreviewed full transcription should remain outside the public repository.
 
