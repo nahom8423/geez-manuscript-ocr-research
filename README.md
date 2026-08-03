@@ -1,5 +1,7 @@
 # Human-in-the-Loop OCR for Degraded Ge'ez Manuscripts
 
+[![Tests](https://github.com/nahom8423/geez-manuscript-ocr-research/actions/workflows/test.yml/badge.svg)](https://github.com/nahom8423/geez-manuscript-ocr-research/actions/workflows/test.yml)
+
 An independent digital-preservation research project studying how OCR, multimodal models, error detection, and human review can produce trustworthy transcriptions of low-resource Ge'ez texts.
 
 ## Why this project exists
@@ -109,6 +111,7 @@ The public case-study repository currently includes data-independent evaluation 
 
 ```text
 README.md
+.github/workflows/test.yml
 scripts/
   __init__.py
   metrics.py
